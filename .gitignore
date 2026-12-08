@@ -1,0 +1,17 @@
+# Compiled class files
+*.class
+
+# Output files
+results.dat
+
+# VS Code settings
+.vscode/
+
+# Eclipse settings (if any)
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
